@@ -67,7 +67,7 @@ The weights mirror those linked from the [Uni-MS-PS](https://github.com/Clement-
 
 ## Pipeline template
 
-`meshroom/uniMsPs.mgt` (*File > New Pipeline > Uni Ms Ps*) runs the structure-from-motion of AliceVision, segments the
+`meshroom/universalPhotometricStereoUnimsps.mgt` (*File > New Pipeline > Universal Photometric Stereo Unimsps*) runs the structure-from-motion of AliceVision, segments the
 object with SAM 3, exports the undistorted images and estimates the normals with `UniMSPS`.
 
 It needs [mrSegmentation](https://github.com/meshroomHub/mrSegmentation) (node `ImageSegmentationSam3`), not in the plugin
@@ -187,7 +187,7 @@ when Uni-MS-PS is not installed in the venv.
 ```
 mrUniMSPS/
 ├── meshroom/
-│   ├── uniMsPs.mgt                # Pipeline template
+│   ├── universalPhotometricStereoUnimsps.mgt                # Pipeline template
 │   └── UniMSPS/
 │       ├── __init__.py
 │       ├── UniMSPS.py             # Meshroom node definition
